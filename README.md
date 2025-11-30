@@ -1,0 +1,2 @@
+# stock
+control de stock
